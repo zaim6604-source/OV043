@@ -1,4 +1,12 @@
-import { Phone, Mail, MapPin, Facebook, Briefcase, ArrowUp } from 'lucide-react'
+import { Phone, Mail, MapPin, Briefcase, ArrowUp } from 'lucide-react'
+
+function FacebookIcon({ size = 15 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </svg>
+  )
+}
 
 const quickLinks = [
   { label: 'Home', href: '#home' },
@@ -46,7 +54,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-blue-500/15 border border-blue-500/30 hover:bg-blue-500/25 text-blue-400 text-sm px-4 py-2 rounded-lg transition-colors"
             >
-              <Facebook size={15} />
+              <FacebookIcon size={15} />
               Follow on Facebook
             </a>
           </div>

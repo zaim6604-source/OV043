@@ -31,7 +31,6 @@ export default function App() {
   return (
     <div className="bg-charcoal min-h-screen overflow-x-hidden">
       <ScrollProgress />
-      <TopBar />
       <Navbar />
       <main>
         <Hero />

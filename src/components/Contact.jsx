@@ -1,5 +1,13 @@
 import { useState } from 'react'
-import { Phone, Mail, MapPin, Facebook, Send, AlertCircle } from 'lucide-react'
+import { Phone, Mail, MapPin, Send, AlertCircle } from 'lucide-react'
+
+function FacebookIcon({ size = 15 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </svg>
+  )
+}
 
 const contactInfo = [
   {
@@ -123,7 +131,7 @@ export default function Contact() {
                   className="flex items-center gap-3 group"
                 >
                   <div className="w-9 h-9 bg-blue-500/15 rounded-lg flex items-center justify-center">
-                    <Facebook size={15} className="text-blue-400" />
+                    <FacebookIcon size={15} />
                   </div>
                   <span className="text-gray-300 text-sm group-hover:text-blue-400 transition-colors">
                     Find us on Facebook
