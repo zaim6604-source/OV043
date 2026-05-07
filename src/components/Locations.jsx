@@ -2,7 +2,7 @@ import { MapPin, Navigation, Globe2 } from 'lucide-react'
 
 const destinations = [
   'Saudi Arabia',
-  'UAE',
+  'United Arab Emirates',
   'Qatar',
   'Kuwait',
   'Oman',
@@ -14,6 +14,7 @@ const destinations = [
 export default function Locations() {
   return (
     <section id="locations" className="bg-charcoal py-20 md:py-28 relative overflow-hidden">
+      
       {/* Background pattern */}
       <div
         className="absolute inset-0 opacity-[0.04]"
@@ -25,26 +26,27 @@ export default function Locations() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center">
+          
           {/* Left: Info */}
           <div>
             <div className="reveal flex items-center gap-3 mb-4">
               <div className="h-px w-12 bg-accent" />
               <span className="text-accent text-sm font-semibold tracking-widest uppercase">
-                Our Reach
+                Our Location
               </span>
             </div>
 
             <h2 className="reveal font-poppins text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">
-              Rooted in{' '}
-              <span className="text-accent">Kurram Agency</span>,<br />
-              Reaching the World
+              Based in{' '}
+              <span className="text-accent">Islamabad</span>,<br />
+              Serving International Markets
             </h2>
 
             <p className="reveal text-gray-300 leading-relaxed mb-8 text-sm">
-              Our headquarters is located in the heart of{' '}
-              <strong className="text-white">Sadda, Kurram Agency</strong>,
-              Khyber Pakhtunkhwa. From here, we have successfully facilitated
-              overseas placements for workers across the globe.
+              Ovais Traders operates from the commercial center of{' '}
+              <strong className="text-white">Blue Area, Islamabad</strong>,
+              providing professional overseas recruitment and manpower services
+              for candidates seeking employment opportunities abroad.
             </p>
 
             {/* Location card */}
@@ -53,14 +55,26 @@ export default function Locations() {
                 <div className="w-12 h-12 bg-accent/15 rounded-xl flex items-center justify-center flex-shrink-0">
                   <Navigation size={22} className="text-accent" />
                 </div>
+
                 <div>
                   <div className="text-white font-semibold mb-1">
-                    Shop No. 1, Bangash Market
+                    Office No. 8, Mezzanine Floor
                   </div>
-                  <div className="text-gray-400 text-sm">Sadda, Kurram Agency</div>
-                  <div className="text-gray-400 text-sm">Khyber Pakhtunkhwa, Pakistan</div>
+
+                  <div className="text-gray-400 text-sm">
+                    Royal Centre (106-W), Blue Area
+                  </div>
+
+                  <div className="text-gray-400 text-sm">
+                    Fazal-e-Haq Road, Islamabad
+                  </div>
+
+                  <div className="text-gray-400 text-sm">
+                    Islamabad Capital Territory, Pakistan
+                  </div>
+
                   <div className="text-accent/60 text-xs mt-2 font-mono">
-                    34.0095° N, 71.5645° E
+                    Islamabad Business District
                   </div>
                 </div>
               </div>
@@ -71,9 +85,10 @@ export default function Locations() {
               <div className="flex items-center gap-2 mb-4">
                 <Globe2 size={16} className="text-accent" />
                 <span className="text-gray-300 text-sm font-semibold">
-                  Placement Destinations
+                  Recruitment Destinations
                 </span>
               </div>
+
               <div className="flex flex-wrap gap-2">
                 {destinations.map((country) => (
                   <span
@@ -91,10 +106,11 @@ export default function Locations() {
           <div className="reveal relative">
             <div className="relative rounded-2xl overflow-hidden border-2 border-accent/20 shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80"
-                alt="Kurram Agency region"
+                src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=1200&q=80"
+                alt="Islamabad Business District"
                 className="w-full h-80 md:h-[440px] object-cover"
               />
+
               <div className="absolute inset-0 bg-gradient-to-br from-charcoal/50 to-charcoal/20" />
             </div>
 
@@ -102,6 +118,7 @@ export default function Locations() {
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
               <div className="relative flex items-center justify-center">
                 <div className="absolute w-12 h-12 rounded-full bg-accent/20 animate-ping2" />
+
                 <div className="relative z-10 w-8 h-8 rounded-full bg-accent flex items-center justify-center shadow-lg shadow-accent/40">
                   <MapPin size={16} className="text-black" />
                 </div>

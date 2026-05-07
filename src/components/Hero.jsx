@@ -18,61 +18,72 @@ export default function Hero() {
             "url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1600&q=80')",
         }}
       />
+      
       {/* Dark gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-br from-black/85 via-charcoal/75 to-black/80" />
+      
       {/* Green accent line at top */}
       <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-accent via-green-400 to-accent" />
 
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-24 md:py-32">
         <div className="max-w-3xl">
+          
           {/* Badge */}
           <div className="reveal inline-flex items-center gap-2 bg-accent/15 border border-accent/30 rounded-full px-4 py-1.5 mb-6">
             <Shield size={14} className="text-accent" />
             <span className="text-accent text-sm font-semibold tracking-wide">
-              License No. 0661 / PWR — Govt. Registered
+              License No. 0834 / RWP — Govt. Approved Recruiting Services
             </span>
           </div>
 
           {/* Headline */}
-          <h1 className="reveal font-poppins text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white leading-tight text-shadow mb-6">
-            Connecting{' '}
-            <span className="text-accent">Local Talent</span>
+          <h1 className="reveal font-poppins text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight text-shadow mb-6">
+            Building Pathways{' '}
+            <span className="text-accent">For Skilled Professionals</span>
             <br />
             to{' '}
             <span className="relative inline-block">
-              Global Opportunities
+              International Careers
               <span className="absolute -bottom-1 left-0 right-0 h-1 bg-accent/50 rounded-full" />
             </span>
           </h1>
 
           {/* Subtext */}
           <p className="reveal font-opensans text-gray-200 text-lg md:text-xl leading-relaxed mb-8 max-w-2xl">
-            Shahab Recruiting Agency — trusted for overseas placements, visa
-            assistance, and trade testing. Proudly serving{' '}
-            <strong className="text-white">Kurram Agency, KPK</strong> and
-            beyond.
+            Ovais Traders provides reliable overseas recruitment, visa guidance,
+            and manpower solutions for candidates seeking employment abroad.
+            Based in{' '}
+            <strong className="text-white">
+              Blue Area, Islamabad
+            </strong>
+            , we are committed to connecting talent with trusted international
+            opportunities.
           </p>
 
           {/* Trust badges */}
           <div className="reveal flex flex-wrap gap-4 mb-10">
-            {['Overseas Recruitment', 'Visa Assistance', 'Trade Testing'].map(
-              (item) => (
-                <div
-                  key={item}
-                  className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-full px-3 py-1"
-                >
-                  <Star size={11} className="text-accent fill-accent" />
-                  <span className="text-gray-300 text-xs font-medium">{item}</span>
-                </div>
-              )
-            )}
+            {[
+              'Overseas Recruitment',
+              'Visa Processing',
+              'International Placements',
+            ].map((item) => (
+              <div
+                key={item}
+                className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-full px-3 py-1"
+              >
+                <Star size={11} className="text-accent fill-accent" />
+                <span className="text-gray-300 text-xs font-medium">
+                  {item}
+                </span>
+              </div>
+            ))}
           </div>
 
           {/* CTA */}
           <div className="reveal flex flex-wrap gap-4">
             <a
-              href="https://wa.me/923009591141"
+              href="https://wa.me/923008505501"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-glow flex items-center gap-2 text-base"
@@ -82,6 +93,7 @@ export default function Hero() {
               </svg>
               Apply via WhatsApp
             </a>
+
             <button
               onClick={() =>
                 document

@@ -58,9 +58,11 @@ export default function Navbar() {
           </div>
           <div className="text-left">
             <div className="font-poppins font-800 text-white text-sm leading-tight">
-              Shahab Recruiting
+              Ovais Traders
             </div>
-            <div className="text-accent text-xs font-semibold">Agency</div>
+            <div className="text-accent text-xs font-semibold">
+              License No: 0834 / RWP
+            </div>
           </div>
         </button>
 
@@ -84,7 +86,7 @@ export default function Navbar() {
 
         {/* CTA */}
         <a
-          href="https://wa.me/923009591141"
+          href="https://wa.me/923008505501"
           target="_blank"
           rel="noopener noreferrer"
           className="hidden md:flex btn-glow items-center gap-2 text-sm"
@@ -121,7 +123,7 @@ export default function Navbar() {
             ))}
           </ul>
           <a
-            href="https://wa.me/923009591141"
+            href="https://wa.me/923008505501"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-glow inline-block mt-3 w-full text-center text-sm"
